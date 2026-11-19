@@ -6,7 +6,7 @@ Postgame Growth Rate in Cookie Clicker is O(t\*sqrt(t))
 We frequently say that Cookie Clicker has exponential growth.
 That is,
 if `f(t)` is the number of cookies you have after `t` seconds,
-then `f(t)` looks like `a^t` for some number `a`.
+then `f(t)` looks like `a^t` for some number `a > 1`.
 And this feels true in the beginning,
 with building upgrades doubling their production,
 and heavenly upgrades and minigames providing a steady source of multipliers.
@@ -49,7 +49,7 @@ At any point in time we can choose to reduce `f(t)` to zero
 to gain a certain number `P` of prestige levels,
 and increase our CpS by a factor of `1+P`.
 
-But let us pretend that every cookie produced is instantaneously accounted for the prestige.
+But let us pretend that every cookie produced instantaneously counts for the prestige.
 In game terms,
 this would be the equivalent of continuously transferring cookies
 from the "cookies baked this ascension" counter
@@ -59,7 +59,7 @@ so whatever upper bound we find in this setting also applies in-game.
 
 The prestige level is the cube root of the total number of cookies sacrificed when ascending,
 divided by 10000.
-(Or you can first divide by one trillion (1e12) and then take the cube root.)
+(Or you can first divide by one trillion (`1e12`) and then take the cube root.)
 In our case,
 since we are continuously sacrificing cookies,
 the total number of sacrificed cookies is `f(t)`,
@@ -228,7 +228,7 @@ In formal terms,
 What about synergy upgrades? And building specials?
 ---------------------------------------------------
 
-Ha, this time I got you!
+Hah, this time I got you!
 For synergy upgrades,
 the same reasoning applies as before,
 the rate of growth just gains another `log(f(t))` factor.
