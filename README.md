@@ -3,6 +3,7 @@ Cookie Musings
 
 Theoretical and philosophical essays about Cookie Clicker.
 
+- [Collapsing Cookies into Black Holes](./collapsing-cookies-into-black-holes.md)
 - [How high can the stock market go?](./stock-market-hard-cap.md)
 - [The stock market duration is a lie](./stock-market-duration.md)
 - [Postgame Growth Rate in Cookie Clicker is O(t\*sqrt(t))](./t-sqrt-t-growth.md)
