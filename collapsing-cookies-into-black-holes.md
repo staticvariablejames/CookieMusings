@@ -2,14 +2,16 @@ Collapsing Cookies into Black Holes
 ===================================
 
 This is an article about physics
-directly inspired by [this `minutephysics` video](https://www.youtube.com/watch?v=brmjWYQi2UM)
+directly inspired by [this `minutephysics` video](https://www.youtube.com/watch?v=brmjWYQi2UM).
 
 The most common (and most spectacular) way of forming a black hole is during a supernova.
-A star dies in an enormous explosion,
-ejecting a bunch of mass onto the universe,
-but the nucleus of the star gets violently compressed into a small object.
-If the mass is large enough, and the explosion is violent enough,
-this astronomical object becomes a black hole.
+The star runs out of fuel.
+With nothing to fuse anymore,
+there's nothing preventing gravitational collapse,
+which compresses the nucleus of the star into a small object.
+The shockwave ejects the outer layer into outer space.
+If the start had enough mass to begin with,
+this small astronomical object becomes a black hole.
 
 But there is another, less glamorous way of forming a black hole:
 simply adding more "stuff" to some existing object.
@@ -60,7 +62,7 @@ which is made "of sugar, fat, and cocoa bases"
 (Hwang and Yakawa, 1980, page 1400).
 
 And scrolling down towards more results was equally unrewarding,
-with none of the pages actually citing their number sources.
+with none of the pages actually citing the sources of their numbers.
 
 Fine, I will do it myself
 -------------------------
@@ -74,7 +76,7 @@ I used a ruler I had lying around to measure the diameter of the cookies to with
 Because cookies are not exactly circular,
 I measured the diameter twice for each cookie, in orthogonal directions,
 kinda like measuring the two axis of an ellipse.
-Then I cracked the cookies in half and measured the thickness approximately at the middle of the cookie.
+Then I split the cookies in half and measured the thickness approximately at the middle of the cookie.
 In total, 38 cookies were measured;
 the averages are as follows.
 
@@ -93,6 +95,12 @@ and nearest integer for the weight.
 The average density, rounded to three decimal places, is 0.544 g/cm^3,
 which is the value I will use in the remainder of the article.
 
+I'm modeling cookies as cylinders.
+A priori this would mean that I would have to scale down that density
+to account for [packing problems](https://en.wikipedia.org/wiki/Sphere_packing);
+but the cookies will crumble,
+so I will assume that our sphere of cookies has a uniform density of about 544 kg/m^3.
+
 Was the previous section just an excuse for me to go buy and eat a bunch of chocolate chip cookies?
 -------------------------------------------------------------------------------------------
 
@@ -100,7 +108,7 @@ No, of course not. It was all in the name of Science™.
 
 I encourage you to replicate my experiment and report your numbers too.
 
-The Schwartzchild Radius of Cookies
+The Schwarzschild Radius of Cookies
 -----------------------------------
 
 With a density of `d kg/m^3`,
@@ -130,10 +138,10 @@ Grouping the term `r` then gives
 
 Plugging in `c = 299792458 m/s`, `G = 6.6743 * 10^(-11) m^3 / (kg*s^2)`, `pi = 3.14159`
 and the density `d = 544 kg/m^3` calculated above
-gives us about `r = 5.4 * 10^11 m` for the Schwwartzchild radius of our sphere made entirely of cookies.
+gives us about `r = 5.4 * 10^11 m` for radius at which our sphere of cookies collapses into a black hole.
 
-But I want to know the number of cookies that fit inside the sphere.
-We go back to the mass equation `M = 4/3 pi r^3 d`
-to calculate that the mass of this sphere is about `3.66 * 10^38 kg`,
+To calculate the _number_ of cookies,
+we go back to the mass equation `M = 4/3 pi r^3 d`.
+The mass of this sphere is about `3.66 * 10^38 kg`,
 and given that each cookie weighs about 10g,
-we need `3.66 * 10^40` (i.e. 36.6 duodecillion) cookies to make our black hole.
+we need `3.66 * 10^40` (i.e. **36.6 duodecillion**) cookies to make our black hole.
